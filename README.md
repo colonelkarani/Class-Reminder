@@ -19,7 +19,9 @@ Everything stays on your own computer.
 
 ## Setup and installation
 **Requirements**
+
 Windows PC or laptop
+
 Zoom already installed and logged in
 
 ### Step 1
