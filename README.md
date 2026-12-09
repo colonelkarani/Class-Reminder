@@ -1,4 +1,4 @@
-# What is it?
+## What is it?
 - Class Reminder is a tiny Windows app.
 - You save your meeting links (Zoom, for example) and tell it WHEN each meeting happens.
 - At that time it opens the link in your browser for you.
@@ -8,7 +8,7 @@ Think of it as an alarm clock that also clicks the link for you.
 
 It's free.
 
-It was not made for skipping classes. This is horrendous. Skipping classes without reviewing them is bad for you, your future clients, whoever pays your school fees and whoever will benefit from your income in the future (family, friends, charities etc)
+**It was not made for skipping classes. This is horrendous. Skipping classes without reviewing is bad for you, your future clients, whoever pays your school fees and whoever will benefit from your income in the future (family, friends, charities etc)**
 
 What it does not do
 It does NOT record anything.
@@ -17,11 +17,12 @@ It does NOT collect your data or send anything over the internet.
 
 Everything stays on your own computer.
 
-Setup and installation
-Requirements
+## Setup and installation
+**Requirements**
 Windows PC or laptop
 Zoom already installed and logged in
-Step 1
+
+### Step 1
 If you plan to use this regularly you need to keep your laptop on at all times for the software to work. Or at least keep it on until your next meeting. This doesn't mean you have to move your mouse everytime, there are windows settings for that
 
 Go to settings on your laptop then system
@@ -42,23 +43,23 @@ Here you can set it however you like. For example this is the setup I use. Yours
 
 You also need your laptop to be plugged in and an internet connection already on. If you have a modern laptop (Windows 10/11) or one made after the stone age, this will not affect your battery health .
 
-https://hp.com
+[Experts view on leaving your app on](https://www.hp.com/my-en/tech-takes/laptops/explainer/is-it-bad-to-leave-laptop-plugged-in.html)
 
 Machines were made to make our lives easier, let them do their job.
 
-Step 2
+### Step 2
 Download the classreminder.exe into your desktop or into a specific folder.
 
 Having a dedicated folder for this is better since it stores the meeting links into a "notebook" called meetings.json which will be created upon your first run.
 
 This may trigger Windows defender or Smart screen since I cannot be bothered paying for a certificate for this software(too expensive).
 
-click **More info → Run anyway
+click **More info → Run anyway**
 
 ![Screenshot](Info/Pasted%20image%2020261209122235.png)
 
-If you do not trust me ... (skip this part if you do)
-You may think I'm a creep just here to steal your data or use your machine to mine crypto, which is totally fair.
+##### If you do not trust me ... (skip this part if you do)
+You may think I'm just here to steal your data or use your machine to mine crypto, which is totally fair.
 
 The source code is in a file written classreminder.py
 
@@ -66,33 +67,35 @@ Feed the source code into any AI, even snapchat ai can do this and ask it if its
 
 To make sure the source code is actually the one used in compilation, you can compile it yourself
 
-using online tools
+- using online tools
 ![Screenshot](Info/Pasted%20image%2020261209114404.png)
 
-Install python yourself and compile the program, or run it natively
-Step 3 (final step)
+- Install python yourself and compile the program, or run it natively
+
+### Step 3 (final step)
 You should see a window like this after downloading the executable
 
 ![Screenshot](Info/Pasted%20image%2020261209115322.png)
 
-Add your meetings there, time in 24hrs system, link and days when the meeting happens
+Add your meetings there, time **in 24hrs** system, link and days when the meeting happens
 
 ![Screenshot](Info/Pasted%20image%2020261209115540.png)
 
 Click add and then open now to test. It uses your default browser to open the link
 
-If this is your first time using zoom, you'll see this popup but for zoom instead of powerpoint. YOU NEED TO HAVE ZOOM ALREADY INSTALLED AND LOGGED IN (this will make sure it logs in with you name and default settings - microphone off and camera off)
+If this is your first time using zoom, you'll see this popup (but for zoom instead of powerpoint). YOU NEED TO HAVE ZOOM ALREADY INSTALLED AND LOGGED IN (this will make sure it logs in with you name and default settings - microphone off and camera off)
 
 IMPORTANT : Click always allow to open zoom so that it can fully automate the workflow
 
 ![Screenshot](Info/Pasted%20image%2020261209120042.png)
 
-Conclusion
-You have now fully automated opening zoom meetings
-The app is a silent runner in the background, dont close it.
-There are already other alternatives for this, but the alternatives are too technical
-I repeat , I do not condone skipping classes
-Contact me if there are any issues
+#### Conclusion
+- You have now fully automated opening zoom meetings
+- The app is a silent runner in the background, dont close it.
+- There are already other alternatives for this, but the alternatives are too technical
+- I repeat , I do not condone skipping classes
+- Contact me if there are any issues
+
 Resource	Roughly what to expect
 Memory (RAM)	About 30-50 MB, less than a single browser tab
 CPU	Close to 0%. It wakes once a second to compare the clock with your meetings, which takes a tiny fraction of a millisecond
