@@ -8,7 +8,7 @@ Think of it as an alarm clock that also clicks the link for you.
 
 It's free.
 
-**It was not made for skipping classes. This is horrendous. Skipping classes without reviewing is bad for you, your future clients, whoever pays your school fees and whoever will benefit from your income in the future (family, friends, charities etc)**
+**It was not made for skipping classes. Skipping classes without reviewing is bad for you, your future clients, whoever pays your school fees and whoever will benefit from your income in the future (family, friends, charities etc)**
 
 What it does not do
 It does NOT record anything.
