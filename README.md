@@ -1,8 +1,9 @@
-What is it?
-Class Reminder is a tiny Windows app.
-You save your meeting links (Zoom, for example) and tell it WHEN each meeting happens.
-At that time it opens the link in your browser for you.
-The link then opens the zoom app, which you already have installed.
+# What is it?
+- Class Reminder is a tiny Windows app.
+- You save your meeting links (Zoom, for example) and tell it WHEN each meeting happens.
+- At that time it opens the link in your browser for you.
+- The link then opens the zoom app, which you already have installed.
+  
 Think of it as an alarm clock that also clicks the link for you.
 
 It's free.
