@@ -45,7 +45,7 @@ Here you can set it however you like. For example this is the setup I use. Yours
 
 You also need your laptop to be plugged in and an internet connection already on. If you have a modern laptop (Windows 10/11) or one made after the stone age, this will not affect your battery health .
 
-[Experts view on leaving your app on](https://www.hp.com/my-en/tech-takes/laptops/explainer/is-it-bad-to-leave-laptop-plugged-in.html)
+[Experts view on leaving your laptop on](https://www.hp.com/my-en/tech-takes/laptops/explainer/is-it-bad-to-leave-laptop-plugged-in.html)
 
 Machines were made to make our lives easier, let them do their job.
 
