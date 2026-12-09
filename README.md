@@ -35,19 +35,19 @@ If you plan to use this regularly you need to keep your laptop on at all times f
 
 Go to settings on your laptop then system
 
-![[Pasted image 20261209112159.png]]
+![Screenshot](Info/Pasted image 20261209112159.png)
 
 Click power and battery
 
-![[Pasted image 20261209112340.png]]
+![Screenshot](Info/Pasted image 20261209112340.png)
 
 Then screen, sleep and hibernate timeouts
 
-![[Pasted image 20261209112440.png]]
+![Screenshot](Info/Pasted image 20261209112440.png)
 
 Here you can set it however you like. For example this is the setup I use. Yours may be set to 5 minutes, change it to 5 hours or time until your next meeting
 
-![[Pasted image 20261209112834.png]]
+![Screenshot](Info/Pasted image 20261209112834.png)
 
 You also need your laptop to be plugged in and an internet connection already on. 
 If you have a modern laptop (Windows 10/11) or one made after the stone age, this will not affect your battery health . 
@@ -77,7 +77,7 @@ Feed the source code into any AI, even snapchat ai can do this and ask it if its
 To make sure the source code is actually the one used in compilation, you can compile it yourself 
 1. using online tools
 
-![[Pasted image 20261209114404.png]]
+![Screenshot](Info/Pasted image 20261209114404.png)
 
 2. Install python yourself and compile the program, or run it natively
 
@@ -86,11 +86,11 @@ To make sure the source code is actually the one used in compilation, you can co
 
 You should see  a window like this after downloading the executable
 
-![[Pasted image 20261209115322.png]]
+![Screenshot](Info/Pasted image 20261209115322.png)
 
 Add your meetings there, time in 24hrs system, link and days when the meeting happens
 
-![[Pasted image 20261209115540.png]]
+![Screenshot](Info/Pasted image 20261209115540.png)
 
 Click add and then open now to test. 
 It uses your default browser to open the link
@@ -100,7 +100,7 @@ YOU NEED TO HAVE ZOOM ALREADY INSTALLED AND LOGGED IN (this will make sure it lo
 
 IMPORTANT : Click always allow to open zoom so that it can fully automate the workflow
 
-![[Pasted image 20261209120042.png]]
+![Screenshot](Info/Pasted image 20261209120042.png)
 
 #### Conclusion
 
